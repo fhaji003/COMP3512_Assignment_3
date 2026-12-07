@@ -1,5 +1,6 @@
 const { sendResults } = require("./helpers.js");
 
+// set up all the gallery routes
 const handleGalleryRoutes = (app, galleries) => {
     app.get("/api/galleries", (req, resp) => {
         resp.json(galleries);
